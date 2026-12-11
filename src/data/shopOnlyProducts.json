@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Casual Lace Up Sneakers",
+        "slug": "casual-lace-up-sneakers",
+        "category": "Shoes",
+        "price": 106,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/casual-lace-up-sneakers.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Coastline Straw Hat",
+        "slug": "coastline-straw-hat",
+        "category": "Cotton",
+        "price": 89,
+        "priceMax": 199,
+        "oldPrice": 0,
+        "image": "/images/products/coastline-straw-hat.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Emporio Armani Sunglasses",
+        "slug": "emporio-armani-sunglasses",
+        "category": "Glasses",
+        "price": 80,
+        "priceMax": 89,
+        "oldPrice": 0,
+        "image": "/images/products/emporio-armani-sunglasses.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Graceful Orange Handbag",
+        "slug": "graceful-orange-handbag",
+        "category": "Shoulder Bags",
+        "price": 53,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/graceful-orange-handbag.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Hamera Winter Jacket",
+        "slug": "hamera-winter-jacket",
+        "category": "Jacket, Long Sleeve, Shirt",
+        "price": 225,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/hamera-winter-jacket.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Men's A-Line Coat",
+        "slug": "mens-a-line-coat",
+        "category": "Jacket, Long Sleeve, Shirt",
+        "price": 302,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/mens-a-line-coat.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Men's Hats",
+        "slug": "mens-hats",
+        "category": "Cotton",
+        "price": 18,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/mens-hats.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Off White calfskin duffle bag",
+        "slug": "off-white-calfskin-duffle-bag",
+        "category": "Shoulder Bags",
+        "price": 28,
+        "priceMax": 99,
+        "oldPrice": 0,
+        "image": "/images/products/off-white-calfskin-duffle-bag.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Ray Ban Sunglasses",
+        "slug": "ray-ban-sunglasses",
+        "category": "Glasses",
+        "price": 81,
+        "priceMax": 113,
+        "oldPrice": 0,
+        "image": "/images/products/ray-ban-sunglasses.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Square Black Plastic Sunglasses",
+        "slug": "square-black-plastic-sunglasses",
+        "category": "Glasses",
+        "price": 120,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/square-black-plastic-sunglasses.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "Trifolio Shoulder Bag",
+        "slug": "trifolio-shoulder-bag",
+        "category": "Shoulder Bags",
+        "price": 200,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/trifolio-shoulder-bag.PNG",
+        "collection": "shop-only"
+    },
+    {
+        "name": "White Premium Leather Sneakers",
+        "slug": "white-premium-leather-sneakers",
+        "category": "Cotton, Shoes",
+        "price": 289,
+        "priceMax": 0,
+        "oldPrice": 0,
+        "image": "/images/products/white-premium-leather-sneakers.PNG",
+        "collection": "shop-only"
+    }
+]

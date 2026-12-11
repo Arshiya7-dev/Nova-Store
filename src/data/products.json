@@ -1,0 +1,248 @@
+[
+    {
+        "name": "Synthetic Leather Hand Wallet",
+        "slug": "synthetic-leather-hand-wallet",
+        "category": [
+            "Shoulder Bags"
+        ],
+        "price": 109,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/synthetic-leather-hand-wallet.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Black Sling Bag",
+        "slug": "black-sling-bag",
+        "category": [
+            "Belt",
+            "Shoulder Bags"
+        ],
+        "price": 69,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/black-sling-bag.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Light Grey Sunglasses",
+        "slug": "light-grey-sunglasses",
+        "category": [
+            "Glasses"
+        ],
+        "price": 89,
+        "priceMax": 199,
+        "oldPrice": null,
+        "image": "/images/products/light-grey-sunglasses.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Vaneli Shoes",
+        "slug": "vaneli-shoes",
+        "category": [
+            "Shoes"
+        ],
+        "price": 98,
+        "priceMax": 109,
+        "oldPrice": null,
+        "image": "/images/products/vaneli-shoes.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Spikeless Golf Shoes",
+        "slug": "spikeless-golf-shoes",
+        "category": [
+            "Shoes"
+        ],
+        "price": 89,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/spikeless-golf-shoes.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Fashion Rectangle Sunglasses",
+        "slug": "fashion-rectangle-sunglasses",
+        "category": [
+            "Glasses"
+        ],
+        "price": 890,
+        "priceMax": 910,
+        "oldPrice": null,
+        "image": "/images/products/fashion-rectangle-sunglasses.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Mini Sling Bag",
+        "slug": "mini-sling-bag",
+        "category": [
+            "Shoulder Bags"
+        ],
+        "price": 820,
+        "priceMax": null,
+        "oldPrice": 900,
+        "image": "/images/products/mini-sling-bag.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Blue Leather Belt",
+        "slug": "blue-leather-belt",
+        "category": [
+            "Belt"
+        ],
+        "price": 60,
+        "priceMax": null,
+        "oldPrice": 88,
+        "image": "/images/products/blue-leather-belt.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Pilot Polarized Sunglasses",
+        "slug": "pilot-polarized-sunglasses",
+        "category": [
+            "Glasses"
+        ],
+        "price": 690,
+        "priceMax": 710,
+        "oldPrice": null,
+        "image": "/images/products/pilot-polarized-sunglasses.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Black Heeled Sandals",
+        "slug": "black-heeled-sandals",
+        "category": [
+            "Shoes"
+        ],
+        "price": 28,
+        "priceMax": 29,
+        "oldPrice": null,
+        "image": "/images/products/black-heeled-sandals.PNG",
+        "collection": "best-sellers"
+    },
+    {
+        "name": "Boombah Jackets Joyous",
+        "slug": "boombah-jackets-joyous",
+        "category": [
+            "Jacket",
+            "Long Sleeve",
+            "Oversized"
+        ],
+        "price": 60,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/boombah-jackets-joyous.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Karl Lagerfeld Paris",
+        "slug": "karl-lagerfeld-paris",
+        "category": [
+            "Shoulder Bags"
+        ],
+        "price": 77,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/karl-lagerfeld-paris.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Orange Leather Sandals",
+        "slug": "orange-leather-sandals",
+        "category": [
+            "Shoes"
+        ],
+        "price": 30,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/orange-leather-sandals.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Vintage Handbag",
+        "slug": "vintage-handbag",
+        "category": [
+            "Shoulder Bags"
+        ],
+        "price": 109,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/vintage-handbag.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Crescent Handbag",
+        "slug": "crescent-handbag",
+        "category": [
+            "Oversized",
+            "Shoulder Bags"
+        ],
+        "price": 190,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/crescent-handbag.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Leo bowling bag",
+        "slug": "leo-bowling-bag",
+        "category": [
+            "Shoulder Bags"
+        ],
+        "price": 69,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/leo-bowling-bag.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Leather Convertible Clutch",
+        "slug": "leather-convertible-clutch",
+        "category": [
+            "Shoulder Bags"
+        ],
+        "price": 89,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/leather-convertible-clutch.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Ermenegildo Zegna Sunglasses",
+        "slug": "ermenegildo-zegna-sunglasses",
+        "category": [
+            "Glasses"
+        ],
+        "price": 89,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/ermenegildo-zegna-sunglasses.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "BOYS' SHORTS blue jeans",
+        "slug": "boys-shorts-blue-jeans",
+        "category": [
+            "Jeans",
+            "Oversized"
+        ],
+        "price": 80,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/boys-shorts-blue-jeans.PNG",
+        "collection": "new-arrivals"
+    },
+    {
+        "name": "Denim shorts Trashed Low waist",
+        "slug": "denim-shorts-trashed-low-waist",
+        "category": [
+            "Jeans",
+            "Oversized"
+        ],
+        "price": 122,
+        "priceMax": null,
+        "oldPrice": null,
+        "image": "/images/products/denim-shorts-trashed-low-waist.PNG",
+        "collection": "new-arrivals"
+    }
+]

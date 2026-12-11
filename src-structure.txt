@@ -1,0 +1,32 @@
+Folder PATH listing
+Volume serial number is 9CB0-DA6E
+C:\USERS\APEX\DESKTOP\NOVA-STORE\SRC
++---app
+|       favicon.ico
+|       globals.css
+|       layout.js
+|       page.jsx
+|       
++---components
+|   +---home
+|   |       FeaturedProducts.jsx
+|   |       FeaturedProductsClient.jsx
+|   |       HeroSlider.jsx
+|   |       SlideOne.jsx
+|   |       SlideTwo.jsx
+|   |       
+|   +---layout
+|   |       AnnouncementBar.jsx
+|   |       Header.jsx
+|   |       
+|   \---ui
+|           button.jsx
+|           
++---data
+|       products.json
+|       shopOnlyProducts.json
+|       
+\---lib
+        api.jsx
+        utils.js
+        
